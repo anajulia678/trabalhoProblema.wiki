@@ -6,3 +6,10 @@ SOLUÇÃO:
  
 os comentários serão enviados diretamente para o numero da câmara municipal, e eles terão acesso diretamente aos problemas que a sociedade cabo-verdense esta passando assim podendo resolve-las mais rápido, pois terão conhecimento das dificuldades passadas no dia a dia da população.
 
+
+ |---------------|----------|---------------|----------|-------------|
+ |  ENTRADA             | 
+ |---------------|
+ | cadastro: nome,email e senha 
+cadastro anônimo: o sistema oferece a opção de entrar sem e-mail.|
+                            
