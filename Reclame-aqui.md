@@ -8,9 +8,9 @@ os comentários serão enviados diretamente para o numero da câmara municipal, 
 
 
  
- |  ENTRADA             | 
- |---------------|
- | cadastro: nome,email e senha 
-cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. 
+ |  ENTRADA             | PÁGINA |
+ |---------------|-----------------|
+ | cadastro: nome,email e senha | local de compartilhamento das informações e fotos.
+cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. |página com as informações compartilhadas
 tela de login|
                             
