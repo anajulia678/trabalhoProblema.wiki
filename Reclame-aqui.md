@@ -11,8 +11,8 @@ os comentários serão enviados diretamente para o numero da câmara municipal, 
  |  ENTRADA        
  |---------------|
  | cadastro: nome,email e senha |
-Todas as informações do site local de compartilhamento das informações e fotos.|
 cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. | 
+Todas as informações do site local de compartilhamento das informações e fotos.|
 página com as informações compartilhadas|
-tela de login
+tela de login|
                             
