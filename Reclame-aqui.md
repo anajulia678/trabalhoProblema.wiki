@@ -11,5 +11,6 @@ os comentários serão enviados diretamente para o numero da câmara municipal, 
  |  ENTRADA             | 
  |---------------|
  | cadastro: nome,email e senha 
-cadastro anônimo: o sistema oferece a opção de entrar sem e-mail.|
+cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. 
+tela de login|
                             
