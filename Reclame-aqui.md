@@ -8,8 +8,8 @@ os comentários serão enviados diretamente para o numero da câmara municipal, 
 
 
  
-| ID |  ENTRADA        
-|------|---------------|
+| ID |  ENTRADA   | Saída |      
+|------|---------------|------------| 
 | FR-01 | cadastro: nome,email e senha |cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. | 
 |FR-02|Todas as informações do site local de compartilhamento das informações e fotos.|
 |FR-03|página com as informações compartilhadas|
