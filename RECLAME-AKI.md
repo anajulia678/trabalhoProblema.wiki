@@ -6,13 +6,12 @@ SOLUÇÃO:
  
 os comentários serão enviados diretamente para o numero da câmara municipal, e eles terão acesso diretamente aos problemas que a sociedade cabo-verdense esta passando assim podendo resolve-las mais rápido, pois terão conhecimento das dificuldades passadas no dia a dia da população.
 
-
  
 | ID |  ENTRADA   | Saída |      
 |------|---------------|------------| 
-| FR-01 | cadastro: nome,email e senha |
-|FR-02| cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. | 
-|FR-03|Todas as informações do site local de compartilhamento das informações e fotos.|
-|FR-04|página com as informações compartilhadas|
-|FR-05|tela de login|
+| FR-01 | cadastro: nome,email e senha | cadastro: nome,email e senha |
+|FR-02| cadastro anônimo: o sistema oferece a opção de entrar sem e-mail. | cadastro: nome,email e senha |
+|FR-03|Todas as informações do site local de compartilhamento das informações e fotos.| Cadastro: nome,email e senha |
+|FR-04|página com as informações compartilhadas| cadastro: nome,email e senha |
+|FR-05|tela de login| cadastro: nome,email e senha |
 
