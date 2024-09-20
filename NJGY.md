@@ -10,3 +10,14 @@ Reclame Aki
 5- A empresa possui Marca ou Manual De Identidade Visual?
 
 6- Qual o objetivo do projeto?
+
+7- Quais são os 3 principais concorrentes da empresa?
+
+8- Quais são as 3 referências de sites modelo?
+
+9- Qual o prazo de lançamento do produto?
+
+10- vamos fazer um contrato ,ok?
+
+
+
