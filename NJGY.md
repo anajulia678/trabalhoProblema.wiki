@@ -7,4 +7,6 @@ Reclame Aki
 
 4- O projeto se refere a (1) site,(2) sistema ou (3) aplicativo? ou todos?
 
-5- A empresa possui Marca ou
+5- A empresa possui Marca ou Manual De Identidade Visual?
+
+6- Qual o objetivo do projeto?
