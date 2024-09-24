@@ -23,7 +23,7 @@ reclame aki
 8- Quais são as 3 referências de sites modelo?
 não somos a cópia, somos a referencia
 
-[Reclame aki](https://www.reclameaqui.com.br/)
+[Reclame aki](https://www.reclameaqui.com.br/)    
 [cabo verde informa](https://www.caboverde.mg.gov.br/cabo-verde)
 
 9- Qual o prazo de lançamento do produto?
